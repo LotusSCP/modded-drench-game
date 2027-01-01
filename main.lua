@@ -38,7 +38,7 @@ LEVEL_KOTH = level_register('level_koth_entry', COURSE_NONE, 'K.O.T.H.', 'koth',
 LEVEL_DUEL = level_register('level_arena_entry', COURSE_NONE, 'Duel', 'duel', 28000, 0x28, 0x28, 0x28) -- TODO: needs glowup?
 LEVEL_TOAD_TOWN = level_register('level_toad_town_entry', COURSE_NONE, 'Toad Town', 'toadtown', 28000, 0x28, 0x28, 0x28)
 LEVEL_KOOPA_KEEP = level_register('level_bowser_castle_entry', COURSE_NONE, 'Koopa Keep', 'koopakeep', 28000, 0x28, 0x28, 0x28)
-LEVEL_PLAYGROUND = level_register('level_playground_entry', COURSE_NONE, 'Playground BUGGED DO NOT PLAY', 'playground', 28000, 0x28, 0x28, 0x28)
+LEVEL_PLAYGROUND = level_register('level_playground_entry', COURSE_NONE, 'Playground', 'playground', 28000, 0x28, 0x28, 0x28)
 gLevelValues.entryLevel = LEVEL_LOBBY
 
 -- team data (copied from Kart Battles)
