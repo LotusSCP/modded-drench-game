@@ -990,7 +990,7 @@ LEVEL_SPAWN_DATA = {
         spawnDist = 400,
     },
     [LEVEL_PLAYGROUND] = {
-        spawnPos = { x = 0, y = 0, z = 0 },
+        spawnPos = { x = 0, y = 0, z = -600 },
         spawnDist = 400,
     },
 }
