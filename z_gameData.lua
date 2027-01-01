@@ -1036,6 +1036,25 @@ LEVEL_SYNC_SETUP = {
             glass = obj_get_first_with_behavior_id_and_field_s32(id_bhvGlass, 0x2F, row)
         end
     end,
+
+    [LEVEL_PLAYGROUND] = function()
+        if gGlobalSyncTable.gameMode ~= GAME_MODE_STAR_STEAL then
+            return
+        end
+
+        if obj_get_first_with_behavior_id(id_bhvStealStar) ~= nil then
+            return
+        end
+
+        spawn_sync_object(
+            id_bhvStealStar,
+            E_MODEL_STAR,
+            0, 500, -600,
+            function(o)
+                o.oHomeX, o.oHomeY, o.oHomeZ = 0, 500, -600
+            end
+        )
+    end,
 }
 
 -- hud for between duel state, ported from the original Duels mod (with modifications to support more players)
