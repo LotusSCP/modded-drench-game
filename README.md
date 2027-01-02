@@ -7,3 +7,5 @@ Original Mod by EmilyEmmi
 # modded-drench-game
 drench game but modded by dizdeale
 # THIS MOD IS ON WIP (WORK IN PROGRESS) EXPECT SOME BUGS
+
+and btw this mod is not on sm64coopdx mods page cause it denied for no permission to edit it but it was a source code.
